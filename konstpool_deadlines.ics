@@ -2,65 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Konstpool deadlines//
 BEGIN:VEVENT
-SUMMARY:Deadline: Höga Kustenstipendiet 2027
-DTSTART;TZID=Europe/Stockholm:20261130T235938
-DTEND;TZID=Europe/Stockholm:20261201T002938
-DESCRIPTION:Organisation: Kramfors kommun\nAnsök här: https://konstpool.
- se/sv/calls/view/6abb83fd717bc8d358cd09a6
-URL:https://konstpool.se/sv/calls/view/6abb83fd717bc8d358cd09a6
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:7 dagar kvar: Höga Kustenstipendiet 2027
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline imorgon: Höga Kustenstipendiet 2027
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Deadline: Konstnärlig gestaltning till nytt badhus i Falkenberg
-DTSTART;TZID=Europe/Stockholm:20261130T235951
-DTEND;TZID=Europe/Stockholm:20261201T002951
-DESCRIPTION:Organisation: Falkenbergs kommun\nAnsök här: https://public.
- clira.io/upphandlingAd/01a1864c-6526-7203-97c1-b433541a931a
-URL:https://public.clira.io/upphandlingAd/01a1864c-6526-7203-97c1-b433541a
- 931a
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:7 dagar kvar: Konstnärlig gestaltning till nytt badhus i Falk
- enberg
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline imorgon: Konstnärlig gestaltning till nytt badhus i 
- Falkenberg
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Deadline: Utlysning offentligt konstverk vid Jonstorpsskolan
-DTSTART;TZID=Europe/Stockholm:20261201T120035
-DTEND;TZID=Europe/Stockholm:20261201T123035
-DESCRIPTION:Organisation: Höganäs kommun\nAnsök här: https://minasidor
- .hoganas.se/oversikt/overview/1704
-URL:https://minasidor.hoganas.se/oversikt/overview/1704
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:7 dagar kvar: Utlysning offentligt konstverk vid Jonstorpsskol
- an
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline imorgon: Utlysning offentligt konstverk vid Jonstorps
- skolan
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Deadline: Konstsällskapet Våga Ses stipendier 2026
 DTSTART;TZID=Europe/Stockholm:20261205T160033
 DTEND;TZID=Europe/Stockholm:20261205T163033
@@ -237,6 +178,27 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline imorgon: SäBo Hackel\, Rimforsa
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deadline: Konstnärlig gestaltning Björnaskolan och Björna simha
+ ll
+DTSTART;TZID=Europe/Stockholm:20270201T235905
+DTEND;TZID=Europe/Stockholm:20270202T002905
+DESCRIPTION:Organisation: Örnsköldsviks museum & konsthall\nAnsök här:
+  https://konstpool.se/sv/calls/view/6af42b771332b2cfd7605d2a
+URL:https://konstpool.se/sv/calls/view/6af42b771332b2cfd7605d2a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:7 dagar kvar: Konstnärlig gestaltning Björnaskolan och Björ
+ na simhall
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline imorgon: Konstnärlig gestaltning Björnaskolan och B
+ jörna simhall
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
