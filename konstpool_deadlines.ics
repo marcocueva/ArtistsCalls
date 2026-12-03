@@ -45,6 +45,26 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Deadline: Open call: Befintligt konstverk – kort ansökningstid!
+DTSTART;TZID=Europe/Stockholm:20261213T235921
+DTEND;TZID=Europe/Stockholm:20261214T002921
+DESCRIPTION:Organisation: Trollhättans stad\nAnsök här: https://www.tro
+ llhattan.se/konsthallen/utlysningar/
+URL:https://www.trollhattan.se/konsthallen/utlysningar/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:7 dagar kvar: Open call: Befintligt konstverk – kort ansökn
+ ingstid!
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline imorgon: Open call: Befintligt konstverk – kort ans
+ ökningstid!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Deadline: Konstgestaltningsuppdrag Toleredsskolan\, Hus D
 DTSTART;TZID=Europe/Stockholm:20261214T235946
 DTEND;TZID=Europe/Stockholm:20261215T002946
@@ -122,6 +142,25 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline imorgon: Konstnärlig gestaltning för Hälsans hus i
   Mullsjö: Uppdrag 2 - trapphus
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deadline: Konstnärlig gestaltning till Stenstalidhallen
+DTSTART;TZID=Europe/Stockholm:20261220T235934
+DTEND;TZID=Europe/Stockholm:20261221T002934
+DESCRIPTION:Organisation: Kristinehamns kommun\nAnsök här: https://www.k
+ ristinehamn.se/konstnarligauppdrag
+URL:https://www.kristinehamn.se/konstnarligauppdrag
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:7 dagar kvar: Konstnärlig gestaltning till Stenstalidhallen
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline imorgon: Konstnärlig gestaltning till Stenstalidhall
+ en
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
