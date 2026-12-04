@@ -1,1 +1,6 @@
+__pycache__/
 __*
+known_events.json
+*.json
+nya_utlysningar.md
+*.ics

@@ -1,12 +1,45 @@
+# config.py
 import re
+from pathlib import Path
 
-API_URL = (
-    "https://konstpool.se/api/public/calls/available"
-    "?culturalFields=Bild/form"
-    "&sort=deadline"
-    "&limit=100"
-    "&skip=0"
-)
+# ============================================================
+# Paths
+# ============================================================
+
+HISTORY_FILE = Path("known_events.json")
+ICS_FILE = "konst_utlysningar.ics"
+MARKDOWN_FILE = "README.md"
+NEW_MARKDOWN_FILE = "nya_utlysningar.md"
+
+# ============================================================
+# Alarms
+# ============================================================
+
+ALARM_DAYS = [
+    14,  # två veckor före deadline
+    7,  # en vecka före deadline
+    1,  # dagen före deadline
+]
+
+SOURCES = [
+    {
+        "name": "konstpool",
+        "type": "json_api",
+        "url": (
+            "https://konstpool.se/api/public/calls/available"
+            "?culturalFields=Bild/form"
+            "&sort=deadline"
+            "&limit=100"
+            "&skip=0"
+        ),
+    },
+    {
+        "name": "stockholm_konst",
+        "type": "html",
+        "url": "https://www.stockholmkonst.se/utlysningar",
+    },
+]
+
 
 SKIP_TYPES = {
     "Utbildning / Seminarium / Konferens",
@@ -21,6 +54,22 @@ SKIP_TYPES = {
     "Frivillig förhandsinsyn",
     "Efterannons",
 }
+
+EVENT_TEMPLATE = {
+    "source": "",
+    "id": "",
+    "title": "",
+    "organization": "",
+    "description": "",
+    "deadline": "",
+    "deadline_human": "",
+    "application_url": "",
+    "pdf_url": "",
+    "budget": None,
+    "skissuppdrag": None,
+    "metadata": {},
+}
+
 
 MONTHS = {
     1: "januari",

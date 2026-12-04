@@ -1,3 +1,6 @@
+# calendar_builder.py
+
+import hashlib
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -7,72 +10,155 @@ from icalendar import (
     Event,
 )
 
+from config import (
+    ALARM_DAYS,
+    ICS_FILE,
+)
+
+
+def create_alarm(days_before, message):
+
+    alarm = Alarm()
+
+    alarm.add(
+        "action",
+        "DISPLAY",
+    )
+
+    alarm.add(
+        "description",
+        message,
+    )
+
+    alarm.add(
+        "trigger",
+        timedelta(days=-days_before),
+    )
+
+    return alarm
+
 
 def create_calendar(events):
 
     cal = Calendar()
 
-    cal.add("prodid", "-//Konstpool deadlines//")
+    cal.add(
+        "prodid",
+        "-//KonstAnnonser//",
+    )
 
-    cal.add("version", "2.0")
+    cal.add(
+        "version",
+        "2.0",
+    )
 
     for event_data in events:
-        deadline = datetime.fromisoformat(event_data["deadline"].replace("Z", "+00:00"))
+        deadline = event_data.get("deadline")
 
-        deadline = deadline.astimezone(ZoneInfo("Europe/Stockholm"))
+        if not deadline:
+            continue
+
+        try:
+            dt = datetime.fromisoformat(
+                deadline.replace(
+                    "Z",
+                    "+00:00",
+                )
+            )
+
+        except ValueError:
+            print(f"Kunde inte tolka deadline: {deadline}")
+
+            continue
+
+        dt = dt.astimezone(ZoneInfo("Europe/Stockholm"))
 
         event = Event()
 
-        event.add("summary", f"Deadline: {event_data['title']}")
+        uid = hashlib.sha256(
+            (event_data["title"] + deadline).encode("utf-8")
+        ).hexdigest()
+
+        event.add(
+            "uid",
+            uid,
+        )
+
+        event.add(
+            "summary",
+            f"Deadline: {event_data['title']}",
+        )
+
+        description = [
+            f"Källa: {event_data['source']}",
+            f"Organisation: {event_data['organization']}",
+            "",
+            event_data.get(
+                "description",
+                "",
+            ),
+            "",
+        ]
+
+        if event_data.get("application_url"):
+            description.append(f"Ansökan: {event_data['application_url']}")
+
+        if event_data.get("pdf_url"):
+            description.append(f"PDF: {event_data['pdf_url']}")
 
         event.add(
             "description",
-            (
-                f"Organisation: "
-                f"{event_data['organization']}\n"
-                f"Ansök här: "
-                f"{event_data['url']}"
-            ),
+            "\n".join(description),
         )
 
-        event.add(
-            "url",
-            event_data["url"],
-        )
+        if event_data.get("application_url"):
+            event.add(
+                "url",
+                event_data["application_url"],
+            )
 
         event.add(
             "dtstart",
-            deadline,
+            dt,
         )
 
         event.add(
             "dtend",
-            deadline + timedelta(minutes=30),
+            dt + timedelta(minutes=30),
         )
 
-        alarm_7 = Alarm()
-        alarm_7.add("action", "DISPLAY")
-        alarm_7.add("description", f"7 dagar kvar: {event_data['title']}")
-        alarm_7.add("trigger", timedelta(days=-7))
+        for days in ALARM_DAYS:
+            if days == 1:
+                text = f"Deadline imorgon: {event_data['title']}"
 
-        event.add_component(alarm_7)
+            elif days == 7:
+                text = f"7 dagar kvar: {event_data['title']}"
 
-        alarm_1 = Alarm()
-        alarm_1.add("action", "DISPLAY")
-        alarm_1.add("description", f"Deadline imorgon: {event_data['title']}")
-        alarm_1.add("trigger", timedelta(days=-1))
+            elif days == 14:
+                text = f"Två veckor kvar: {event_data['title']}"
 
-        event.add_component(alarm_1)
+            else:
+                text = f"{days} dagar kvar: {event_data['title']}"
 
-        cal.add_component(event)
+            event.add_component(
+                create_alarm(
+                    days,
+                    text,
+                )
+            )
 
-    return cal
+            # DETTA SAKNAS
+            cal.add_component(event)
+        return cal
 
 
-def save_calendar(cal):
+def save_calendar(
+    cal,
+    filename="konstutlysningar.ics",
+):
 
     with open(
-        "konstpool_deadlines.ics",
+        ICS_FILE,
         "wb",
     ) as f:
         f.write(cal.to_ical())
