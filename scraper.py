@@ -50,6 +50,7 @@ def get_application_url(call):
 
 
 def extract_budget(description):
+    """Extract budget from free-text description."""
     if not description:
         return None
 
@@ -62,6 +63,7 @@ def extract_budget(description):
 
 
 def extract_skissuppdrag(description):
+    """Extract sketch assignments and fee."""
     if not description:
         return None
 
@@ -78,7 +80,6 @@ def extract_skissuppdrag(description):
 
 
 def parse_konstpool(data):
-
     events = []
 
     for call in data:
@@ -95,10 +96,18 @@ def parse_konstpool(data):
         if not deadline:
             continue
 
-        description = call.get(
-            "description",
-            "",
-        )
+        description = call.get("description", "")
+
+        proposal_fee = call.get("proposalFee")
+        execution_fee = call.get("executionFee")
+
+        # API-fält först, regex som fallback
+        budget = execution_fee or extract_budget(description)
+
+        if proposal_fee:
+            skissuppdrag = (1, proposal_fee)
+        else:
+            skissuppdrag = extract_skissuppdrag(description)
 
         event = deepcopy(EVENT_TEMPLATE)
 
@@ -113,8 +122,8 @@ def parse_konstpool(data):
                 "deadline_human": format_deadline(deadline),
                 "application_url": get_application_url(call),
                 "pdf_url": "",
-                "budget": extract_budget(description),
-                "skissuppdrag": (extract_skissuppdrag(description)),
+                "budget": budget,
+                "skissuppdrag": skissuppdrag,
                 "call_type": call_type.get("name"),
             }
         )
@@ -122,6 +131,53 @@ def parse_konstpool(data):
         events.append(event)
 
     return events
+
+
+# def parse_konstpool(data):
+#
+#    events = []
+#
+#    for call in data:
+#        call_type = call.get("callType")
+#
+#        if not call_type:
+#            continue
+#
+#        if call_type.get("name") in SKIP_TYPES:
+#            continue
+#
+#        deadline = call.get("applicationDeadline")
+#
+#        if not deadline:
+#            continue
+#
+#        description = call.get(
+#            "description",
+#            "",
+#        )
+#
+#        event = deepcopy(EVENT_TEMPLATE)
+#
+#        event.update(
+#            {
+#                "source": "Konstpool",
+#                "id": call.get("_id"),
+#                "title": call.get("name", ""),
+#                "organization": (call.get("organization", {}).get("name", "")),
+#                "description": description,
+#                "deadline": deadline,
+#                "deadline_human": format_deadline(deadline),
+#                "application_url": get_application_url(call),
+#                "pdf_url": "",
+#                "budget": extract_budget(description),
+#                "skissuppdrag": (extract_skissuppdrag(description)),
+#                "call_type": call_type.get("name"),
+#            }
+#        )
+#
+#        events.append(event)
+#
+#    return events
 
 
 def parse_stockholm_konst(html):

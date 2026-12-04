@@ -1,11 +1,24 @@
 from collections import defaultdict
 
 
+def format_number(value):
+    """
+    Format numbers with spaces as thousands separators.
+    """
+
+    if value is None:
+        return ""
+
+    try:
+        return f"{int(value):,}".replace(",", " ")
+    except (ValueError, TypeError):
+        return str(value)
+
+
 def generate_markdown(
     events,
-    filename="Readme.md",
+    filename="README.md",
 ):
-
     grouped = defaultdict(list)
 
     for event in events:
@@ -23,33 +36,39 @@ def generate_markdown(
     ) as f:
         f.write(
             "## Konstutlysningar\n\n"
-            "Ett litet program som sammansätter nya konst utlysningar från flera källor\n\n"
+            "Ett litet program som samlar konstutlysningar "
+            "från flera olika källor.\n\n"
         )
+
         f.write("### Aktuella utlysningar\n\n")
 
         for call_type in sorted(grouped):
-            f.write(f"#### {call_type}\n\n")
+            f.write(f"## {call_type}\n\n")
 
             for event in sorted(
                 grouped[call_type],
                 key=lambda x: x.get("deadline") or "",
             ):
-                f.write(f"{event['title']}\n\n")
+                f.write(f"### {event.get('title', 'Saknar titel')}\n\n")
 
-                f.write(f"**Källa:** {event['source']}\n\n")
+                if event.get("source"):
+                    f.write(f"**Källa:** {event['source']}\n\n")
 
-                f.write(f"**Organisation:** {event['organization']}\n\n")
+                if event.get("organization"):
+                    f.write(f"**Organisation:** {event['organization']}\n\n")
 
-                if event.get("deadline"):
+                if event.get("deadline_human"):
                     f.write(f"**Deadline:** {event['deadline_human']}\n\n")
 
                 if event.get("budget"):
-                    f.write(f"**Budget:** {event['budget']:,} kr\n\n")
+                    f.write(f"**Budget:** {format_number(event['budget'])} kr\n\n")
 
                 if event.get("skissuppdrag"):
                     count, fee = event["skissuppdrag"]
 
-                    f.write(f"**Skissuppdrag:** {count} st à {fee:,} kr\n\n")
+                    f.write(
+                        f"**Skissuppdrag:** {count} st à {format_number(fee)} kr\n\n"
+                    )
 
                 if event.get("description"):
                     f.write(f"{event['description']}\n\n")
@@ -61,8 +80,3 @@ def generate_markdown(
                     f.write(f"PDF: {event['pdf_url']}\n\n")
 
                 f.write("---\n\n")
-
-
-## ============================================================
-## Markdown
-## ============================================================
