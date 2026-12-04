@@ -184,6 +184,49 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Deadline: Konsthantverk\, slöjd och design till Kulturstråket i 
+ Uddevalla
+DTSTART;TZID=Europe/Stockholm:20270110T235957
+DTEND;TZID=Europe/Stockholm:20270111T002957
+DESCRIPTION:Organisation: Konstpool - Löskonst\nAnsök här: https://kons
+ tpool.se/sv/calls/view/6b09b4f9f63785261fb17546
+URL:https://konstpool.se/sv/calls/view/6b09b4f9f63785261fb17546
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:7 dagar kvar: Konsthantverk\, slöjd och design till Kulturstr
+ åket i Uddevalla
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline imorgon: Konsthantverk\, slöjd och design till Kultu
+ rstråket i Uddevalla
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deadline: Två konstnärliga gestaltningsuppdrag till Viskadalsban
+ an
+DTSTART;TZID=Europe/Stockholm:20270111T235933
+DTEND;TZID=Europe/Stockholm:20270112T002933
+DESCRIPTION:Organisation: Marks kommun\nAnsök här: https://esource.clira
+ .io/upphandling/27888f1b-f7d6-4360-99cd-89d59588383c
+URL:https://esource.clira.io/upphandling/27888f1b-f7d6-4360-99cd-89d595883
+ 83c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:7 dagar kvar: Två konstnärliga gestaltningsuppdrag till Visk
+ adalsbanan
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline imorgon: Två konstnärliga gestaltningsuppdrag till 
+ Viskadalsbanan
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Deadline: Löskonst till Kälby gruppboende i Eskilstuna
 DTSTART;TZID=Europe/Stockholm:20270111T235942
 DTEND;TZID=Europe/Stockholm:20270112T002942
