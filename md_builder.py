@@ -22,18 +22,19 @@ def generate_markdown(
         encoding="utf-8",
     ) as f:
         f.write(
-            "#  Ett litet program som sammansätter kända konstutlysningar från flera källor\n\n"
+            "## Konstutlysningar\n\n"
+            "Ett litet program som sammansätter nya konst utlysningar från flera källor\n\n"
         )
-        f.write("# Aktuella konstutlysningar\n\n")
+        f.write("### Aktuella utlysningar\n\n")
 
         for call_type in sorted(grouped):
-            f.write(f"# {call_type}\n\n")
+            f.write(f"#### {call_type}\n\n")
 
             for event in sorted(
                 grouped[call_type],
                 key=lambda x: x.get("deadline") or "",
             ):
-                f.write(f"## {event['title']}\n\n")
+                f.write(f"{event['title']}\n\n")
 
                 f.write(f"**Källa:** {event['source']}\n\n")
 
@@ -48,7 +49,7 @@ def generate_markdown(
                 if event.get("skissuppdrag"):
                     count, fee = event["skissuppdrag"]
 
-                    f.write(f"**Skissuppdrag:** {count} st, {fee:,} kr\n\n")
+                    f.write(f"**Skissuppdrag:** {count} st à {fee:,} kr\n\n")
 
                 if event.get("description"):
                     f.write(f"{event['description']}\n\n")
@@ -62,6 +63,6 @@ def generate_markdown(
                 f.write("---\n\n")
 
 
-# ============================================================
-# Markdown
-# ============================================================
+## ============================================================
+## Markdown
+## ============================================================

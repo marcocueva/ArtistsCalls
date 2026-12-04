@@ -1,10 +1,12 @@
-#  Ett litet program som sammansätter kända konstutlysningar från flera källor
+## Konstutlysningar
 
-# Aktuella konstutlysningar
+Ett litet program som sammansätter nya konst utlysningar från flera källor
 
-# Gestaltningsuppdrag
+### Aktuella utlysningar
 
-## Konstnärlig gestaltning till ögonmottagningen på Hudiksvalls sjukhus
+#### Gestaltningsuppdrag
+
+Konstnärlig gestaltning till ögonmottagningen på Hudiksvalls sjukhus
 
 **Källa:** Konstpool
 
@@ -14,7 +16,7 @@
 
 **Budget:** 470,000 kr
 
-**Skissuppdrag:** 1 st, 30,000 kr
+**Skissuppdrag:** 1 st à 30,000 kr
 
 Konstnärer och konstnärsgrupper bjuds in att inkomma med intresseanmälan gällande konstnärlig gestaltning av ögonmottagningen på Hudiksvalls sjukhus Hus 10, som behöver nya lokaler. Temat Kroppsligt seende undersöker relationen mellan syn, beröring, ljus, rörelse och perception. Gestaltningen bör sträva efter universell utformning där flera sinnen aktiveras, genom arbete med exempelvis materialitet, ytor, ljusförändringar, skuggspel och taktila kvaliteter. Skissuppdrag: 30 000 SEK. Budget 470 000 SEK. 
 
@@ -22,7 +24,7 @@ Ansökan: https://www.regiongavleborg.se/kultur/verksamhet/konst/offentlig-konst
 
 ---
 
-## Konstgestaltningsuppdrag Toleredsskolan, Hus D
+Konstgestaltningsuppdrag Toleredsskolan, Hus D
 
 **Källa:** Konstpool
 
@@ -32,7 +34,7 @@ Ansökan: https://www.regiongavleborg.se/kultur/verksamhet/konst/offentlig-konst
 
 **Budget:** 800,000 kr
 
-**Skissuppdrag:** 3 st, 35,000 kr
+**Skissuppdrag:** 3 st à 35,000 kr
 
 Konstnärer bjuds in att lämna intresseanmälan för att delta i upphandlingen av konstgestaltningsuppdrag för Toleredsskolan. Uppdraget omfattar två delar: gestaltning på fasad  samt objekt på mark i anslutning till entré till matsal, bibliotek, elevcafé och musikundervisning. Fasadgestaltningen ska utföras på betongelementen med mosaik, som relief e.d. Ledord för gestaltningsuppdraget är detsamma som skolans – ”Utforska, Engagera och Inspirera”.  Skolans elever ska även involveras innan arbetet påbörjas. Skissuppdrag: 3 x 35 000 SEK. Budget: 800 000 SEK.
 
@@ -40,7 +42,7 @@ Ansökan: https://www.kommersannons.se/goteborg/Notice/QualificationNotice/Quali
 
 ---
 
-## Gestaltningsuppdrag för Godsfinkan Nyhamnen
+Gestaltningsuppdrag för Godsfinkan Nyhamnen
 
 **Källa:** Konstpool
 
@@ -54,7 +56,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6ad72d7671647ef55fc34437
 
 ---
 
-## Konstnärlig gestaltning för Hälsans hus i Mullsjö: Uppdrag 1 - skulptur utomhus
+Konstnärlig gestaltning för Hälsans hus i Mullsjö: Uppdrag 1 - skulptur utomhus
 
 **Källa:** Konstpool
 
@@ -70,7 +72,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6adf705c196b4aa986759817
 
 ---
 
-## Konstnärlig gestaltning för Hälsans hus i Mullsjö: Uppdrag 2 - trapphus
+Konstnärlig gestaltning för Hälsans hus i Mullsjö: Uppdrag 2 - trapphus
 
 **Källa:** Konstpool
 
@@ -84,7 +86,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6adf79fc644bb2b9d10c72f8
 
 ---
 
-## Konstnärlig gestaltning till Stenstalidhallen
+Konstnärlig gestaltning till Stenstalidhallen
 
 **Källa:** Konstpool
 
@@ -100,7 +102,7 @@ Ansökan: https://www.kristinehamn.se/konstnarligauppdrag
 
 ---
 
-## Förskolan Winquists väg | Spånga
+Förskolan Winquists väg | Spånga
 
 **Källa:** Stockholm Konst
 
@@ -114,7 +116,7 @@ PDF: https://wp.stockholmkonst.se/wp-content/uploads/2026/11/Bil.1-Utlysning-Kon
 
 ---
 
-## Två konstnärliga gestaltningsuppdrag till Viskadalsbanan
+Två konstnärliga gestaltningsuppdrag till Viskadalsbanan
 
 **Källa:** Konstpool
 
@@ -122,7 +124,7 @@ PDF: https://wp.stockholmkonst.se/wp-content/uploads/2026/11/Bil.1-Utlysning-Kon
 
 **Deadline:** 11 januari 2027 kl. 23:59 (svensk tid), 38 dagar kvar
 
-**Skissuppdrag:** 1 st, 63,000 kr
+**Skissuppdrag:** 1 st à 63,000 kr
 
 Viskadalsbanan är en 8.4 mil lång tågsträcka som löper från Borås till Varberg. Syftet med konstprojektet är att erbjuda konstnärliga nedslag på temat Liv, rörelse och röster på stationsområdena i vardera ort där tågen stannar inom Marks kommun. I första etappen genomförs två konstnärliga gestaltningsuppdrag i Assberg resp. Horred. I Assberg finns möjlighet för konsten att bidra till att platsen upplevs som mer välkomnande, medan gestaltningen i Horred kan integreras i och framhäva fasaden på stationsbyggnaden. Skissuppdrag: 63 000 SEK per uppdrag. Budget: 550 000 resp. 800 000 SEK. 
 
@@ -130,7 +132,7 @@ Ansökan: https://esource.clira.io/upphandling/27888f1b-f7d6-4360-99cd-89d595883
 
 ---
 
-## SäBo Hackel, Rimforsa
+SäBo Hackel, Rimforsa
 
 **Källa:** Konstpool
 
@@ -144,7 +146,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6afc19302219b102b17c9391
 
 ---
 
-## Konstnärlig gestaltning Björnaskolan och Björna simhall
+Konstnärlig gestaltning Björnaskolan och Björna simhall
 
 **Källa:** Konstpool
 
@@ -158,9 +160,9 @@ Ansökan: https://konstpool.se/sv/calls/view/6af42b771332b2cfd7605d2a
 
 ---
 
-# Löskonst
+#### Löskonst
 
-## Open call: Befintligt konstverk – kort ansökningstid!
+Open call: Befintligt konstverk – kort ansökningstid!
 
 **Källa:** Konstpool
 
@@ -176,7 +178,7 @@ Ansökan: https://www.trollhattan.se/konsthallen/utlysningar/
 
 ---
 
-## Konsthantverk, slöjd och design till Kulturstråket i Uddevalla
+Konsthantverk, slöjd och design till Kulturstråket i Uddevalla
 
 **Källa:** Konstpool
 
@@ -192,7 +194,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6b09b4f9f63785261fb17546
 
 ---
 
-## Löskonst till Kälby gruppboende i Eskilstuna
+Löskonst till Kälby gruppboende i Eskilstuna
 
 **Källa:** Konstpool
 
@@ -206,9 +208,9 @@ Ansökan: https://konstpool.se/sv/calls/view/6adf50595362998ccaae78ec
 
 ---
 
-# Stipendium / Stöd
+#### Stipendium / Stöd
 
-## Konstsällskapet Våga Ses stipendier 2026
+Konstsällskapet Våga Ses stipendier 2026
 
 **Källa:** Konstpool
 
@@ -223,7 +225,7 @@ Ansökan: https://www.vagase.se/stipendium
 
 ---
 
-## Keramiskt Stipendium - ansök om eller nominera
+Keramiskt Stipendium - ansök om eller nominera
 
 **Källa:** Konstpool
 
