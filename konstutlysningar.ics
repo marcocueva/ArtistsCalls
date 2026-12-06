@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KonstAnnonser//
+BEGIN:VEVENT
+SUMMARY:Deadline: Konstnärlig gestaltning till ögonmottagningen på Hudi
+ ksvalls sjukhus
+DTSTART;TZID=Europe/Stockholm:20261207T235902
+DTEND;TZID=Europe/Stockholm:20261208T002902
+UID:c4a451ec425a7dadb36116f2e406f665230e53db12329b9138d474f15fe6fe48
+DESCRIPTION:Källa: Konstpool\nOrganisation: Region Gävleborg\n\nKonstnä
+ rer och konstnärsgrupper bjuds in att inkomma med intresseanmälan gälla
+ nde konstnärlig gestaltning av ögonmottagningen på Hudiksvalls sjukhus 
+ Hus 10\, som behöver nya lokaler. Temat Kroppsligt seende undersöker rel
+ ationen mellan syn\, beröring\, ljus\, rörelse och perception. Gestaltni
+ ngen bör sträva efter universell utformning där flera sinnen aktiveras
+ \, genom arbete med exempelvis materialitet\, ytor\, ljusförändringar\, 
+ skuggspel och taktila kvaliteter. Skissuppdrag: 30 000 SEK. Budget 470 000
+  SEK. \n\nAnsökan: https://www.regiongavleborg.se/kultur/verksamhet/konst
+ /offentlig-konst/konst-i-byggprojekt/aktuella-utlysningar/konstnarlig-milj
+ ogestaltning-till-ogonmottagningen-pa-hudiksvalls-sjukhus/
+URL:https://www.regiongavleborg.se/kultur/verksamhet/konst/offentlig-konst
+ /konst-i-byggprojekt/aktuella-utlysningar/konstnarlig-miljogestaltning-til
+ l-ogonmottagningen-pa-hudiksvalls-sjukhus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Två veckor kvar: Konstnärlig gestaltning till ögonmottagnin
+ gen på Hudiksvalls sjukhus
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:7 dagar kvar: Konstnärlig gestaltning till ögonmottagningen 
+ på Hudiksvalls sjukhus
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline imorgon: Konstnärlig gestaltning till ögonmottagnin
+ gen på Hudiksvalls sjukhus
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deadline: Konstnärlig gestaltning till ögonmottagningen på Hudi
+ ksvalls sjukhus
+DTSTART;TZID=Europe/Stockholm:20261207T235902
+DTEND;TZID=Europe/Stockholm:20261208T002902
+UID:c4a451ec425a7dadb36116f2e406f665230e53db12329b9138d474f15fe6fe48
+DESCRIPTION:Källa: Konstpool\nOrganisation: Region Gävleborg\n\nKonstnä
+ rer och konstnärsgrupper bjuds in att inkomma med intresseanmälan gälla
+ nde konstnärlig gestaltning av ögonmottagningen på Hudiksvalls sjukhus 
+ Hus 10\, som behöver nya lokaler. Temat Kroppsligt seende undersöker rel
+ ationen mellan syn\, beröring\, ljus\, rörelse och perception. Gestaltni
+ ngen bör sträva efter universell utformning där flera sinnen aktiveras
+ \, genom arbete med exempelvis materialitet\, ytor\, ljusförändringar\, 
+ skuggspel och taktila kvaliteter. Skissuppdrag: 30 000 SEK. Budget 470 000
+  SEK. \n\nAnsökan: https://www.regiongavleborg.se/kultur/verksamhet/konst
+ /offentlig-konst/konst-i-byggprojekt/aktuella-utlysningar/konstnarlig-milj
+ ogestaltning-till-ogonmottagningen-pa-hudiksvalls-sjukhus/
+URL:https://www.regiongavleborg.se/kultur/verksamhet/konst/offentlig-konst
+ /konst-i-byggprojekt/aktuella-utlysningar/konstnarlig-miljogestaltning-til
+ l-ogonmottagningen-pa-hudiksvalls-sjukhus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Två veckor kvar: Konstnärlig gestaltning till ögonmottagnin
+ gen på Hudiksvalls sjukhus
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:7 dagar kvar: Konstnärlig gestaltning till ögonmottagningen 
+ på Hudiksvalls sjukhus
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline imorgon: Konstnärlig gestaltning till ögonmottagnin
+ gen på Hudiksvalls sjukhus
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deadline: Konstnärlig gestaltning till ögonmottagningen på Hudi
+ ksvalls sjukhus
+DTSTART;TZID=Europe/Stockholm:20261207T235902
+DTEND;TZID=Europe/Stockholm:20261208T002902
+UID:c4a451ec425a7dadb36116f2e406f665230e53db12329b9138d474f15fe6fe48
+DESCRIPTION:Källa: Konstpool\nOrganisation: Region Gävleborg\n\nKonstnä
+ rer och konstnärsgrupper bjuds in att inkomma med intresseanmälan gälla
+ nde konstnärlig gestaltning av ögonmottagningen på Hudiksvalls sjukhus 
+ Hus 10\, som behöver nya lokaler. Temat Kroppsligt seende undersöker rel
+ ationen mellan syn\, beröring\, ljus\, rörelse och perception. Gestaltni
+ ngen bör sträva efter universell utformning där flera sinnen aktiveras
+ \, genom arbete med exempelvis materialitet\, ytor\, ljusförändringar\, 
+ skuggspel och taktila kvaliteter. Skissuppdrag: 30 000 SEK. Budget 470 000
+  SEK. \n\nAnsökan: https://www.regiongavleborg.se/kultur/verksamhet/konst
+ /offentlig-konst/konst-i-byggprojekt/aktuella-utlysningar/konstnarlig-milj
+ ogestaltning-till-ogonmottagningen-pa-hudiksvalls-sjukhus/
+URL:https://www.regiongavleborg.se/kultur/verksamhet/konst/offentlig-konst
+ /konst-i-byggprojekt/aktuella-utlysningar/konstnarlig-miljogestaltning-til
+ l-ogonmottagningen-pa-hudiksvalls-sjukhus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Två veckor kvar: Konstnärlig gestaltning till ögonmottagnin
+ gen på Hudiksvalls sjukhus
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:7 dagar kvar: Konstnärlig gestaltning till ögonmottagningen 
+ på Hudiksvalls sjukhus
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline imorgon: Konstnärlig gestaltning till ögonmottagnin
+ gen på Hudiksvalls sjukhus
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

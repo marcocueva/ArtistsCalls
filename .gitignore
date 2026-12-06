@@ -4,5 +4,4 @@ known_events.json
 *.json
 nya_utlysningar.md
 *.md
-*.ics
 *_*.py
