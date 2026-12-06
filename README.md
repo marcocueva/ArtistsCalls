@@ -12,7 +12,7 @@ Ett litet program som samlar konstutlysningar från flera olika källor.
 
 **Organisation:** Region Gävleborg
 
-**Deadline:** 7 december 2026 kl. 23:59 (svensk tid), 3 dagar kvar
+**Deadline:** 7 december 2026 kl. 23:59 (svensk tid), 1 dagar kvar
 
 **Budget:** 470 000 kr
 
@@ -30,7 +30,7 @@ Ansökan: https://www.regiongavleborg.se/kultur/verksamhet/konst/offentlig-konst
 
 **Organisation:** Stadsfastighetsförvaltningen (Göteborgs stad)
 
-**Deadline:** 14 december 2026 kl. 23:59 (svensk tid), 10 dagar kvar
+**Deadline:** 14 december 2026 kl. 23:59 (svensk tid), 8 dagar kvar
 
 **Budget:** 800 000 kr
 
@@ -48,7 +48,7 @@ Ansökan: https://www.kommersannons.se/goteborg/Notice/QualificationNotice/Quali
 
 **Organisation:** MKB Fastighets AB
 
-**Deadline:** 18 december 2026 kl. 12:00 (svensk tid), 14 dagar kvar
+**Deadline:** 18 december 2026 kl. 12:00 (svensk tid), 12 dagar kvar
 
 **Budget:** 1 000 000 kr
 
@@ -66,7 +66,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6ad72d7671647ef55fc34437
 
 **Organisation:** Region Jönköpings län
 
-**Deadline:** 18 december 2026 kl. 23:59 (svensk tid), 14 dagar kvar
+**Deadline:** 18 december 2026 kl. 23:59 (svensk tid), 12 dagar kvar
 
 **Budget:** 630 000 kr
 
@@ -86,7 +86,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6adf705c196b4aa986759817
 
 **Organisation:** Region Jönköpings län
 
-**Deadline:** 18 december 2026 kl. 23:59 (svensk tid), 14 dagar kvar
+**Deadline:** 18 december 2026 kl. 23:59 (svensk tid), 12 dagar kvar
 
 **Budget:** 370 000 kr
 
@@ -104,7 +104,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6adf79fc644bb2b9d10c72f8
 
 **Organisation:** Kristinehamns kommun
 
-**Deadline:** 20 december 2026 kl. 23:59 (svensk tid), 16 dagar kvar
+**Deadline:** 20 december 2026 kl. 23:59 (svensk tid), 14 dagar kvar
 
 **Budget:** 920 000 kr
 
@@ -134,7 +134,7 @@ PDF: https://wp.stockholmkonst.se/wp-content/uploads/2026/11/Bil.1-Utlysning-Kon
 
 **Organisation:** Marks kommun
 
-**Deadline:** 11 januari 2027 kl. 23:59 (svensk tid), 38 dagar kvar
+**Deadline:** 11 januari 2027 kl. 23:59 (svensk tid), 36 dagar kvar
 
 **Skissuppdrag:** 1 st à 63 000 kr
 
@@ -150,7 +150,7 @@ Ansökan: https://esource.clira.io/upphandling/27888f1b-f7d6-4360-99cd-89d595883
 
 **Organisation:** Kinda kommun
 
-**Deadline:** 28 januari 2027 kl. 23:59 (svensk tid), 55 dagar kvar
+**Deadline:** 28 januari 2027 kl. 23:59 (svensk tid), 53 dagar kvar
 
 **Budget:** 470 000 kr
 
@@ -168,7 +168,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6afc19302219b102b17c9391
 
 **Organisation:** Örnsköldsviks museum & konsthall
 
-**Deadline:** 1 februari 2027 kl. 23:59 (svensk tid), 59 dagar kvar
+**Deadline:** 1 februari 2027 kl. 23:59 (svensk tid), 57 dagar kvar
 
 **Budget:** 1 200 000 kr
 
@@ -188,7 +188,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6af42b771332b2cfd7605d2a
 
 **Organisation:** Trollhättans stad
 
-**Deadline:** 13 december 2026 kl. 23:59 (svensk tid), 9 dagar kvar
+**Deadline:** 13 december 2026 kl. 23:59 (svensk tid), 7 dagar kvar
 
 **Budget:** 200 000 kr
 
@@ -204,7 +204,7 @@ Ansökan: https://www.trollhattan.se/konsthallen/utlysningar/
 
 **Organisation:** Konstpool - Löskonst
 
-**Deadline:** 10 januari 2027 kl. 23:59 (svensk tid), 37 dagar kvar
+**Deadline:** 10 januari 2027 kl. 23:59 (svensk tid), 35 dagar kvar
 
 Kulturstråket i Uddevalla ska vara mer än en plats. Det ska vara en levande miljö som berättar om människorna, kulturen och kreativiteten i vårt samhälle. Därför eftersöks nu inredningsdetaljer och objekt som kan bidra till att förverkliga Kulturstråkets inredningsmanifest.
 
@@ -220,7 +220,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6b09b4f9f63785261fb17546
 
 **Organisation:** Konstpool - Löskonst
 
-**Deadline:** 11 januari 2027 kl. 23:59 (svensk tid), 38 dagar kvar
+**Deadline:** 11 januari 2027 kl. 23:59 (svensk tid), 36 dagar kvar
 
 Eskilstuna kommun söker befintliga konstverk för inköp till det nybyggda Kälby gruppboende inom socialpsykiatrin. Boendet ligger i en naturnära miljö omgiven av björkskog och grönområden. Konsten ska bidra till en positiv, välkomnande och trivsam miljö för boende, personal och besökare. Utlysningen omfattar väggbaserade konstverk för inomhusplacering samt skulpturala verk för utomhusmiljön. Konstverk som förmedlar natur, gemenskap, harmoni och livsglädje är särskilt välkomna.
 
@@ -230,28 +230,13 @@ Ansökan: https://konstpool.se/sv/calls/view/6adf50595362998ccaae78ec
 
 ## Stipendium / Stöd
 
-### Konstsällskapet Våga Ses stipendier 2026
-
-**Källa:** Konstpool
-
-**Organisation:** Konstsällskapet Våga Se
-
-**Deadline:** 5 december 2026 kl. 16:00 (svensk tid), 1 dagar kvar
-
-Konstsällskapet Våga Se grundades 1992 med syfte att stödja samtidskonsten och skapa en möjlighet för alla att äga och uppleva konst. Varje år delar sällskapet ut flera konststipendier till lovande konstnärer. För 2026 uppgår summan till totalt 50 000 SEK fördelat på fyra stipendier, inom kategorierna måleri, originalgrafik, skulptur och textil. En sökande tilldelas 20 000 SEK och separatutställning på Galleri Helle Knudsen. Tre sökande tilldelas 10 000 SEK vardera samt grupputställning på Galleri Helle Knudsen. 
-
-
-Ansökan: https://www.vagase.se/stipendium
-
----
-
 ### Keramiskt Stipendium - ansök om eller nominera
 
 **Källa:** Konstpool
 
 **Organisation:** Höganäs kommun
 
-**Deadline:** 31 december 2026 kl. 23:59 (svensk tid), 27 dagar kvar
+**Deadline:** 31 december 2026 kl. 23:59 (svensk tid), 25 dagar kvar
 
 Höganäs kommun vill genom sitt keramiska stipendium uppmärksamma framstående keramiker som har tillfört keramiknäringen i Höganäs kvalitet och nyskapande. Det innebär att stipendiet lyfter konstnärlig kvalitet och nyskapande inom keramiken med utgångspunkt i Höganäs starka keramiska tradition. Ansökan bedöms utifrån konstnärlig verksamhet och kvalitet. Summa: 50 000 SEK. 
 

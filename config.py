@@ -7,7 +7,7 @@ from pathlib import Path
 # ============================================================
 
 HISTORY_FILE = Path("known_events.json")
-ICS_FILE = "konst_utlysningar.ics"
+ICS_FILE = "konstutlysningar.ics"
 MARKDOWN_FILE = "README.md"
 NEW_MARKDOWN_FILE = "nya_utlysningar.md"
 
