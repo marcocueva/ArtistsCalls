@@ -6,31 +6,13 @@ Ett litet program som samlar konstutlysningar från flera olika källor.
 
 ## Gestaltningsuppdrag
 
-### Konstnärlig gestaltning till ögonmottagningen på Hudiksvalls sjukhus
-
-**Källa:** Konstpool
-
-**Organisation:** Region Gävleborg
-
-**Deadline:** 7 december 2026 kl. 23:59 (svensk tid), 1 dagar kvar
-
-**Budget:** 470 000 kr
-
-**Skissuppdrag:** 1 st à 30 000 kr
-
-Konstnärer och konstnärsgrupper bjuds in att inkomma med intresseanmälan gällande konstnärlig gestaltning av ögonmottagningen på Hudiksvalls sjukhus Hus 10, som behöver nya lokaler. Temat Kroppsligt seende undersöker relationen mellan syn, beröring, ljus, rörelse och perception. Gestaltningen bör sträva efter universell utformning där flera sinnen aktiveras, genom arbete med exempelvis materialitet, ytor, ljusförändringar, skuggspel och taktila kvaliteter. Skissuppdrag: 30 000 SEK. Budget 470 000 SEK. 
-
-Ansökan: https://www.regiongavleborg.se/kultur/verksamhet/konst/offentlig-konst/konst-i-byggprojekt/aktuella-utlysningar/konstnarlig-miljogestaltning-till-ogonmottagningen-pa-hudiksvalls-sjukhus/
-
----
-
 ### Konstgestaltningsuppdrag Toleredsskolan, Hus D
 
 **Källa:** Konstpool
 
 **Organisation:** Stadsfastighetsförvaltningen (Göteborgs stad)
 
-**Deadline:** 14 december 2026 kl. 23:59 (svensk tid), 8 dagar kvar
+**Deadline:** 14 december 2026 kl. 23:59 (svensk tid), 6 dagar kvar
 
 **Budget:** 800 000 kr
 
@@ -48,7 +30,7 @@ Ansökan: https://www.kommersannons.se/goteborg/Notice/QualificationNotice/Quali
 
 **Organisation:** MKB Fastighets AB
 
-**Deadline:** 18 december 2026 kl. 12:00 (svensk tid), 12 dagar kvar
+**Deadline:** 18 december 2026 kl. 12:00 (svensk tid), 10 dagar kvar
 
 **Budget:** 1 000 000 kr
 
@@ -66,7 +48,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6ad72d7671647ef55fc34437
 
 **Organisation:** Region Jönköpings län
 
-**Deadline:** 18 december 2026 kl. 23:59 (svensk tid), 12 dagar kvar
+**Deadline:** 18 december 2026 kl. 23:59 (svensk tid), 10 dagar kvar
 
 **Budget:** 630 000 kr
 
@@ -86,7 +68,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6adf705c196b4aa986759817
 
 **Organisation:** Region Jönköpings län
 
-**Deadline:** 18 december 2026 kl. 23:59 (svensk tid), 12 dagar kvar
+**Deadline:** 18 december 2026 kl. 23:59 (svensk tid), 10 dagar kvar
 
 **Budget:** 370 000 kr
 
@@ -104,7 +86,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6adf79fc644bb2b9d10c72f8
 
 **Organisation:** Kristinehamns kommun
 
-**Deadline:** 20 december 2026 kl. 23:59 (svensk tid), 14 dagar kvar
+**Deadline:** 20 december 2026 kl. 23:59 (svensk tid), 12 dagar kvar
 
 **Budget:** 920 000 kr
 
@@ -134,7 +116,7 @@ PDF: https://wp.stockholmkonst.se/wp-content/uploads/2026/11/Bil.1-Utlysning-Kon
 
 **Organisation:** Marks kommun
 
-**Deadline:** 11 januari 2027 kl. 23:59 (svensk tid), 36 dagar kvar
+**Deadline:** 11 januari 2027 kl. 23:59 (svensk tid), 34 dagar kvar
 
 **Skissuppdrag:** 1 st à 63 000 kr
 
@@ -144,13 +126,53 @@ Ansökan: https://esource.clira.io/upphandling/27888f1b-f7d6-4360-99cd-89d595883
 
 ---
 
+### Konstnärlig gestaltning till Framnäsbadet: Uppdrag 2 – interiör
+
+**Källa:** Konstpool
+
+**Organisation:** Lidköpings kommun
+
+**Deadline:** 18 januari 2027 kl. 23:59 (svensk tid), 41 dagar kvar
+
+**Budget:** 850 000 kr
+
+**Skissuppdrag:** 1 st à 50 000 kr
+
+Lidköpings kommun söker en konstnär/konstnärsgrupp för en platsspecifik konstgestaltning i flera delar till den övre entréhallen och omklädningsrumskorridoren i det nya Framnäsbadet.
+
+Den övergripande tematiken för Framnäsbadets konst är "Skärvor", i betydelsen fragment av material, minnen och rumsliga sammanhang som tillsammans formar en helhet. I detta möte uppstår en berättelse i flera lager, där dåtid och nutid, kultur och natur, det beständiga och det förgängliga förhåller sig till och formar varandra.
+
+Ansökan: https://konstpool.se/sv/calls/view/6b09ad4ef63785261fb17542
+
+---
+
+### Konstnärlig gestaltning till Framnäsbadet: Uppdrag 1 – entrétorg (utomhus)
+
+**Källa:** Konstpool
+
+**Organisation:** Lidköpings kommun
+
+**Deadline:** 18 januari 2027 kl. 23:59 (svensk tid), 41 dagar kvar
+
+**Budget:** 1 000 000 kr
+
+**Skissuppdrag:** 1 st à 60 000 kr
+
+Lidköpings kommun söker en konstnär/konstnärsgrupp för en platsspecifik konstgestaltning i en eller flera delar till det nya Framnäsbadets entrétorg.
+
+Den övergripande tematiken för Framnäsbadets konst är "Skärvor", i betydelsen fragment av material, minnen och rumsliga sammanhang som tillsammans formar en helhet. I detta möte uppstår en berättelse i flera lager, där dåtid och nutid, kultur och natur, det beständiga och det förgängliga förhåller sig till och formar varandra.
+
+Ansökan: https://konstpool.se/sv/calls/view/6b09ad44f63785261fb17540
+
+---
+
 ### SäBo Hackel, Rimforsa
 
 **Källa:** Konstpool
 
 **Organisation:** Kinda kommun
 
-**Deadline:** 28 januari 2027 kl. 23:59 (svensk tid), 53 dagar kvar
+**Deadline:** 28 januari 2027 kl. 23:59 (svensk tid), 51 dagar kvar
 
 **Budget:** 470 000 kr
 
@@ -168,7 +190,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6afc19302219b102b17c9391
 
 **Organisation:** Örnsköldsviks museum & konsthall
 
-**Deadline:** 1 februari 2027 kl. 23:59 (svensk tid), 57 dagar kvar
+**Deadline:** 1 februari 2027 kl. 23:59 (svensk tid), 55 dagar kvar
 
 **Budget:** 1 200 000 kr
 
@@ -180,6 +202,24 @@ Ansökan: https://konstpool.se/sv/calls/view/6af42b771332b2cfd7605d2a
 
 ---
 
+### Gestaltningsuppdrag Hallonbergen centrum
+
+**Källa:** Konstpool
+
+**Organisation:** Sundbybergs stad
+
+**Deadline:** 7 februari 2027 kl. 23:59 (svensk tid), 61 dagar kvar
+
+**Budget:** 1 250 000 kr
+
+**Skissuppdrag:** 1 st à 50 000 kr
+
+Sundbybergs stad söker en konstnär för en permanent gestaltning på torgterrassen vid Hallonbergen centrum. Gestaltningen ska samspela med platsens framtida utformning och bidra till dess identitet. Ett lekfullt uttryck som väcker nyfikenhet välkomnas. Valet av teknik, material och uttryck är öppet. Ljus kan vara ett sätt att ge verket närvaro utan att ta stor fysisk plats, men är inget krav. Gestaltningen ska vara beständig och lämpad för permanent placering utomhus.
+
+Ansökan: https://konstpool.se/sv/calls/view/6ad0d1b93fa0b2cce62931aa
+
+---
+
 ## Löskonst
 
 ### Open call: Befintligt konstverk – kort ansökningstid!
@@ -188,7 +228,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6af42b771332b2cfd7605d2a
 
 **Organisation:** Trollhättans stad
 
-**Deadline:** 13 december 2026 kl. 23:59 (svensk tid), 7 dagar kvar
+**Deadline:** 13 december 2026 kl. 23:59 (svensk tid), 5 dagar kvar
 
 **Budget:** 200 000 kr
 
@@ -204,7 +244,7 @@ Ansökan: https://www.trollhattan.se/konsthallen/utlysningar/
 
 **Organisation:** Konstpool - Löskonst
 
-**Deadline:** 10 januari 2027 kl. 23:59 (svensk tid), 35 dagar kvar
+**Deadline:** 10 januari 2027 kl. 23:59 (svensk tid), 33 dagar kvar
 
 Kulturstråket i Uddevalla ska vara mer än en plats. Det ska vara en levande miljö som berättar om människorna, kulturen och kreativiteten i vårt samhälle. Därför eftersöks nu inredningsdetaljer och objekt som kan bidra till att förverkliga Kulturstråkets inredningsmanifest.
 
@@ -220,7 +260,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6b09b4f9f63785261fb17546
 
 **Organisation:** Konstpool - Löskonst
 
-**Deadline:** 11 januari 2027 kl. 23:59 (svensk tid), 36 dagar kvar
+**Deadline:** 11 januari 2027 kl. 23:59 (svensk tid), 34 dagar kvar
 
 Eskilstuna kommun söker befintliga konstverk för inköp till det nybyggda Kälby gruppboende inom socialpsykiatrin. Boendet ligger i en naturnära miljö omgiven av björkskog och grönområden. Konsten ska bidra till en positiv, välkomnande och trivsam miljö för boende, personal och besökare. Utlysningen omfattar väggbaserade konstverk för inomhusplacering samt skulpturala verk för utomhusmiljön. Konstverk som förmedlar natur, gemenskap, harmoni och livsglädje är särskilt välkomna.
 
@@ -236,7 +276,7 @@ Ansökan: https://konstpool.se/sv/calls/view/6adf50595362998ccaae78ec
 
 **Organisation:** Höganäs kommun
 
-**Deadline:** 31 december 2026 kl. 23:59 (svensk tid), 25 dagar kvar
+**Deadline:** 31 december 2026 kl. 23:59 (svensk tid), 23 dagar kvar
 
 Höganäs kommun vill genom sitt keramiska stipendium uppmärksamma framstående keramiker som har tillfört keramiknäringen i Höganäs kvalitet och nyskapande. Det innebär att stipendiet lyfter konstnärlig kvalitet och nyskapande inom keramiken med utgångspunkt i Höganäs starka keramiska tradition. Ansökan bedöms utifrån konstnärlig verksamhet och kvalitet. Summa: 50 000 SEK. 
 

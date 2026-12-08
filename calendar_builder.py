@@ -4,15 +4,14 @@ import hashlib
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
+from config import (
+    ALARM_DAYS,
+    ICS_FILE,
+)
 from icalendar import (
     Alarm,
     Calendar,
     Event,
-)
-
-from config import (
-    ALARM_DAYS,
-    ICS_FILE,
 )
 
 
@@ -149,7 +148,7 @@ def create_calendar(events):
 
             # DETTA SAKNAS
             cal.add_component(event)
-        return cal
+    return cal
 
 
 def save_calendar(
