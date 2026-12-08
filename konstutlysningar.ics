@@ -2,119 +2,104 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//KonstAnnonser//
 BEGIN:VEVENT
-SUMMARY:Deadline: Konstnärlig gestaltning till ögonmottagningen på Hudi
- ksvalls sjukhus
-DTSTART;TZID=Europe/Stockholm:20261207T235902
-DTEND;TZID=Europe/Stockholm:20261208T002902
-UID:c4a451ec425a7dadb36116f2e406f665230e53db12329b9138d474f15fe6fe48
-DESCRIPTION:Källa: Konstpool\nOrganisation: Region Gävleborg\n\nKonstnä
- rer och konstnärsgrupper bjuds in att inkomma med intresseanmälan gälla
- nde konstnärlig gestaltning av ögonmottagningen på Hudiksvalls sjukhus 
- Hus 10\, som behöver nya lokaler. Temat Kroppsligt seende undersöker rel
- ationen mellan syn\, beröring\, ljus\, rörelse och perception. Gestaltni
- ngen bör sträva efter universell utformning där flera sinnen aktiveras
- \, genom arbete med exempelvis materialitet\, ytor\, ljusförändringar\, 
- skuggspel och taktila kvaliteter. Skissuppdrag: 30 000 SEK. Budget 470 000
-  SEK. \n\nAnsökan: https://www.regiongavleborg.se/kultur/verksamhet/konst
- /offentlig-konst/konst-i-byggprojekt/aktuella-utlysningar/konstnarlig-milj
- ogestaltning-till-ogonmottagningen-pa-hudiksvalls-sjukhus/
-URL:https://www.regiongavleborg.se/kultur/verksamhet/konst/offentlig-konst
- /konst-i-byggprojekt/aktuella-utlysningar/konstnarlig-miljogestaltning-til
- l-ogonmottagningen-pa-hudiksvalls-sjukhus/
+SUMMARY:Deadline: Open call: Befintligt konstverk – kort ansökningstid!
+DTSTART;TZID=Europe/Stockholm:20261213T235921
+DTEND;TZID=Europe/Stockholm:20261214T002921
+UID:0190c2f761533b1d74ba15a9305bba0d276d0feb0a1dfb1cf4a203d661675532
+DESCRIPTION:Källa: Konstpool\nOrganisation: Trollhättans stad\n\nTrollh
+ ättans stad köper in ett befintligt konstverk till Sveriges första Samv
+ erkanshus för våld i nära relationer. Vägghängda verk alternativt hä
+ ngande verk som bidrar till en välkomnande\, trygg och inkluderande atmos
+ fär sökes\, för placering i entré. Väggytan är 3x3 m. Inköpet genom
+ förs 2026 och levereras senast mars 2027. Ansök med PDF om max 10 MB\, m
+ ärkt med namn och efternamn. Konstkonsult samlar in och presenterar förs
+ lag till kommunens samrådsgrupp. Budget: 200 000 SEK. \n\nAnsökan: https
+ ://www.trollhattan.se/konsthallen/utlysningar/
+URL:https://www.trollhattan.se/konsthallen/utlysningar/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Två veckor kvar: Konstnärlig gestaltning till ögonmottagnin
- gen på Hudiksvalls sjukhus
+DESCRIPTION:Två veckor kvar: Open call: Befintligt konstverk – kort ans
+ ökningstid!
 TRIGGER:-P14D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7 dagar kvar: Konstnärlig gestaltning till ögonmottagningen 
- på Hudiksvalls sjukhus
+DESCRIPTION:7 dagar kvar: Open call: Befintligt konstverk – kort ansökn
+ ingstid!
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Deadline imorgon: Konstnärlig gestaltning till ögonmottagnin
- gen på Hudiksvalls sjukhus
+DESCRIPTION:Deadline imorgon: Open call: Befintligt konstverk – kort ans
+ ökningstid!
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Deadline: Konstnärlig gestaltning till ögonmottagningen på Hudi
- ksvalls sjukhus
-DTSTART;TZID=Europe/Stockholm:20261207T235902
-DTEND;TZID=Europe/Stockholm:20261208T002902
-UID:c4a451ec425a7dadb36116f2e406f665230e53db12329b9138d474f15fe6fe48
-DESCRIPTION:Källa: Konstpool\nOrganisation: Region Gävleborg\n\nKonstnä
- rer och konstnärsgrupper bjuds in att inkomma med intresseanmälan gälla
- nde konstnärlig gestaltning av ögonmottagningen på Hudiksvalls sjukhus 
- Hus 10\, som behöver nya lokaler. Temat Kroppsligt seende undersöker rel
- ationen mellan syn\, beröring\, ljus\, rörelse och perception. Gestaltni
- ngen bör sträva efter universell utformning där flera sinnen aktiveras
- \, genom arbete med exempelvis materialitet\, ytor\, ljusförändringar\, 
- skuggspel och taktila kvaliteter. Skissuppdrag: 30 000 SEK. Budget 470 000
-  SEK. \n\nAnsökan: https://www.regiongavleborg.se/kultur/verksamhet/konst
- /offentlig-konst/konst-i-byggprojekt/aktuella-utlysningar/konstnarlig-milj
- ogestaltning-till-ogonmottagningen-pa-hudiksvalls-sjukhus/
-URL:https://www.regiongavleborg.se/kultur/verksamhet/konst/offentlig-konst
- /konst-i-byggprojekt/aktuella-utlysningar/konstnarlig-miljogestaltning-til
- l-ogonmottagningen-pa-hudiksvalls-sjukhus/
+SUMMARY:Deadline: Open call: Befintligt konstverk – kort ansökningstid!
+DTSTART;TZID=Europe/Stockholm:20261213T235921
+DTEND;TZID=Europe/Stockholm:20261214T002921
+UID:0190c2f761533b1d74ba15a9305bba0d276d0feb0a1dfb1cf4a203d661675532
+DESCRIPTION:Källa: Konstpool\nOrganisation: Trollhättans stad\n\nTrollh
+ ättans stad köper in ett befintligt konstverk till Sveriges första Samv
+ erkanshus för våld i nära relationer. Vägghängda verk alternativt hä
+ ngande verk som bidrar till en välkomnande\, trygg och inkluderande atmos
+ fär sökes\, för placering i entré. Väggytan är 3x3 m. Inköpet genom
+ förs 2026 och levereras senast mars 2027. Ansök med PDF om max 10 MB\, m
+ ärkt med namn och efternamn. Konstkonsult samlar in och presenterar förs
+ lag till kommunens samrådsgrupp. Budget: 200 000 SEK. \n\nAnsökan: https
+ ://www.trollhattan.se/konsthallen/utlysningar/
+URL:https://www.trollhattan.se/konsthallen/utlysningar/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Två veckor kvar: Konstnärlig gestaltning till ögonmottagnin
- gen på Hudiksvalls sjukhus
+DESCRIPTION:Två veckor kvar: Open call: Befintligt konstverk – kort ans
+ ökningstid!
 TRIGGER:-P14D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7 dagar kvar: Konstnärlig gestaltning till ögonmottagningen 
- på Hudiksvalls sjukhus
+DESCRIPTION:7 dagar kvar: Open call: Befintligt konstverk – kort ansökn
+ ingstid!
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Deadline imorgon: Konstnärlig gestaltning till ögonmottagnin
- gen på Hudiksvalls sjukhus
+DESCRIPTION:Deadline imorgon: Open call: Befintligt konstverk – kort ans
+ ökningstid!
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Deadline: Konstnärlig gestaltning till ögonmottagningen på Hudi
- ksvalls sjukhus
-DTSTART;TZID=Europe/Stockholm:20261207T235902
-DTEND;TZID=Europe/Stockholm:20261208T002902
-UID:c4a451ec425a7dadb36116f2e406f665230e53db12329b9138d474f15fe6fe48
-DESCRIPTION:Källa: Konstpool\nOrganisation: Region Gävleborg\n\nKonstnä
- rer och konstnärsgrupper bjuds in att inkomma med intresseanmälan gälla
- nde konstnärlig gestaltning av ögonmottagningen på Hudiksvalls sjukhus 
- Hus 10\, som behöver nya lokaler. Temat Kroppsligt seende undersöker rel
- ationen mellan syn\, beröring\, ljus\, rörelse och perception. Gestaltni
- ngen bör sträva efter universell utformning där flera sinnen aktiveras
- \, genom arbete med exempelvis materialitet\, ytor\, ljusförändringar\, 
- skuggspel och taktila kvaliteter. Skissuppdrag: 30 000 SEK. Budget 470 000
-  SEK. \n\nAnsökan: https://www.regiongavleborg.se/kultur/verksamhet/konst
- /offentlig-konst/konst-i-byggprojekt/aktuella-utlysningar/konstnarlig-milj
- ogestaltning-till-ogonmottagningen-pa-hudiksvalls-sjukhus/
-URL:https://www.regiongavleborg.se/kultur/verksamhet/konst/offentlig-konst
- /konst-i-byggprojekt/aktuella-utlysningar/konstnarlig-miljogestaltning-til
- l-ogonmottagningen-pa-hudiksvalls-sjukhus/
+SUMMARY:Deadline: Open call: Befintligt konstverk – kort ansökningstid!
+DTSTART;TZID=Europe/Stockholm:20261213T235921
+DTEND;TZID=Europe/Stockholm:20261214T002921
+UID:0190c2f761533b1d74ba15a9305bba0d276d0feb0a1dfb1cf4a203d661675532
+DESCRIPTION:Källa: Konstpool\nOrganisation: Trollhättans stad\n\nTrollh
+ ättans stad köper in ett befintligt konstverk till Sveriges första Samv
+ erkanshus för våld i nära relationer. Vägghängda verk alternativt hä
+ ngande verk som bidrar till en välkomnande\, trygg och inkluderande atmos
+ fär sökes\, för placering i entré. Väggytan är 3x3 m. Inköpet genom
+ förs 2026 och levereras senast mars 2027. Ansök med PDF om max 10 MB\, m
+ ärkt med namn och efternamn. Konstkonsult samlar in och presenterar förs
+ lag till kommunens samrådsgrupp. Budget: 200 000 SEK. \n\nAnsökan: https
+ ://www.trollhattan.se/konsthallen/utlysningar/
+URL:https://www.trollhattan.se/konsthallen/utlysningar/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Två veckor kvar: Konstnärlig gestaltning till ögonmottagnin
- gen på Hudiksvalls sjukhus
+DESCRIPTION:Två veckor kvar: Open call: Befintligt konstverk – kort ans
+ ökningstid!
 TRIGGER:-P14D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:7 dagar kvar: Konstnärlig gestaltning till ögonmottagningen 
- på Hudiksvalls sjukhus
+DESCRIPTION:7 dagar kvar: Open call: Befintligt konstverk – kort ansökn
+ ingstid!
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Deadline imorgon: Konstnärlig gestaltning till ögonmottagnin
- gen på Hudiksvalls sjukhus
+DESCRIPTION:Deadline imorgon: Open call: Befintligt konstverk – kort ans
+ ökningstid!
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
