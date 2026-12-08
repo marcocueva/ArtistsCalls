@@ -100,7 +100,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline imorgon: Open call: Befintligt konstverk – kort ans
  ökningstid!
-=======
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -1555,8 +1554,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Deadline: Förskolan Winquists väg | Spånga
-DTSTART;TZID=Europe/Stockholm:20270106T000000
-DTEND;TZID=Europe/Stockholm:20270106T003000
+DTSTART;TZID=Europe/Stockholm:20270106T010000
+DTEND;TZID=Europe/Stockholm:20270106T013000
 UID:a7b834b0e41c0a36589e4ab68fad175850311b124ea8cafc8b66ca8da32ccf3c
 DESCRIPTION:Källa: Stockholm Konst\nOrganisation: Stockholm Konst\n\n\n\n
  Ansökan: https://www.kommersannons.se/stockholm/Notice/NoticeOverview.asp
@@ -1582,8 +1581,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Deadline: Förskolan Winquists väg | Spånga
-DTSTART;TZID=Europe/Stockholm:20270106T000000
-DTEND;TZID=Europe/Stockholm:20270106T003000
+DTSTART;TZID=Europe/Stockholm:20270106T010000
+DTEND;TZID=Europe/Stockholm:20270106T013000
 UID:a7b834b0e41c0a36589e4ab68fad175850311b124ea8cafc8b66ca8da32ccf3c
 DESCRIPTION:Källa: Stockholm Konst\nOrganisation: Stockholm Konst\n\n\n\n
  Ansökan: https://www.kommersannons.se/stockholm/Notice/NoticeOverview.asp
@@ -1609,8 +1608,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Deadline: Förskolan Winquists väg | Spånga
-DTSTART;TZID=Europe/Stockholm:20270106T000000
-DTEND;TZID=Europe/Stockholm:20270106T003000
+DTSTART;TZID=Europe/Stockholm:20270106T010000
+DTEND;TZID=Europe/Stockholm:20270106T013000
 UID:a7b834b0e41c0a36589e4ab68fad175850311b124ea8cafc8b66ca8da32ccf3c
 DESCRIPTION:Källa: Stockholm Konst\nOrganisation: Stockholm Konst\n\n\n\n
  Ansökan: https://www.kommersannons.se/stockholm/Notice/NoticeOverview.asp
