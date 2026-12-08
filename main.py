@@ -156,9 +156,11 @@ def main():
         MARKDOWN_FILE,
     )
 
-    cal = create_calendar(events)
+    # cal = create_calendar(events)
+    # save_calendar(cal)
+    from calendar_builder import save_all_calendars
 
-    save_calendar(cal)
+    save_all_calendars(events)
 
     generate_markdown(
         new_events,

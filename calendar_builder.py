@@ -1,4 +1,4 @@
-# calendar_builder.py
+# # calendar_builder.py
 
 import hashlib
 from datetime import datetime, timedelta
@@ -16,6 +16,10 @@ from icalendar import (
 
 
 def create_alarm(days_before, message):
+    """
+    Create a display alarm that triggers
+    a given number of days before the event.
+    """
 
     alarm = Alarm()
 
@@ -37,7 +41,19 @@ def create_alarm(days_before, message):
     return alarm
 
 
-def create_calendar(events):
+def create_calendar(events, with_alarms=True):
+    """
+    Build an iCalendar object from a list of events.
+
+    Parameters
+    ----------
+    events : list
+        Event dictionaries.
+
+    with_alarms : bool
+        If True, attach reminders.
+        If False, generate a clean calendar.
+    """
 
     cal = Calendar()
 
@@ -67,13 +83,13 @@ def create_calendar(events):
 
         except ValueError:
             print(f"Kunde inte tolka deadline: {deadline}")
-
             continue
 
         dt = dt.astimezone(ZoneInfo("Europe/Stockholm"))
 
         event = Event()
 
+        # Create a stable UID based on title + deadline
         uid = hashlib.sha256(
             (event_data["title"] + deadline).encode("utf-8")
         ).hexdigest()
@@ -126,38 +142,69 @@ def create_calendar(events):
             dt + timedelta(minutes=30),
         )
 
-        for days in ALARM_DAYS:
-            if days == 1:
-                text = f"Deadline imorgon: {event_data['title']}"
+        # Optional alarms
+        if with_alarms:
+            for days in ALARM_DAYS:
+                if days == 1:
+                    text = f"Deadline imorgon: {event_data['title']}"
 
-            elif days == 7:
-                text = f"7 dagar kvar: {event_data['title']}"
+                elif days == 7:
+                    text = f"7 dagar kvar: {event_data['title']}"
 
-            elif days == 14:
-                text = f"Två veckor kvar: {event_data['title']}"
+                elif days == 14:
+                    text = f"Två veckor kvar: {event_data['title']}"
 
-            else:
-                text = f"{days} dagar kvar: {event_data['title']}"
+                else:
+                    text = f"{days} dagar kvar: {event_data['title']}"
 
-            event.add_component(
-                create_alarm(
-                    days,
-                    text,
+                event.add_component(
+                    create_alarm(
+                        days,
+                        text,
+                    )
                 )
-            )
 
-            # DETTA SAKNAS
-            cal.add_component(event)
+        # Add the event ONCE after alarms have been attached
+        cal.add_component(event)
+
+    # Return after processing ALL events
     return cal
 
 
-def save_calendar(
-    cal,
-    filename="konstutlysningar.ics",
-):
+def save_calendar(cal, filename):
+    """
+    Save an iCalendar file.
+    """
 
-    with open(
-        ICS_FILE,
-        "wb",
-    ) as f:
+    with open(filename, "wb") as f:
         f.write(cal.to_ical())
+
+
+def save_all_calendars(events):
+    """
+    Generate both calendar variants:
+    - with alarms
+    - without alarms
+    """
+
+    calendar_with_alarms = create_calendar(
+        events,
+        with_alarms=True,
+    )
+
+    calendar_without_alarms = create_calendar(
+        events,
+        with_alarms=False,
+    )
+
+    save_calendar(
+        calendar_with_alarms,
+        ICS_FILE,
+    )
+
+    save_calendar(
+        calendar_without_alarms,
+        "konstutlysningar_no_alarms.ics",
+    )
+
+    print(f"ICS files saved ({len(events)} events)")
