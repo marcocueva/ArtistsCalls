@@ -175,6 +175,24 @@ DESCRIPTION:Källa: Konstpool\nOrganisation: Konstpool - Löskonst\n\nEski
 URL:https://konstpool.se/sv/calls/view/6adf50595362998ccaae78ec
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Deadline: Utlysning för det keramiska stråket i Höganäs kommun
+DTSTART;TZID=Europe/Stockholm:20270112T235904
+DTEND;TZID=Europe/Stockholm:20270113T002904
+UID:cf3c2f9aeb0284b705957b983fb51222575374eda79657302f7f49a18c0af023
+DESCRIPTION:Källa: Konstpool\nOrganisation: Höganäs kommun\n\nProfessio
+ nella konstnärer med intresse för keramiska uttryck bjuds in att lämna 
+ förslag till konstverk för det keramiska stråket i Höganäs\, som komm
+ er att omfatta minst sex möjliga platser för placering. Stråket binder 
+ ihop centrala Höganäs med Keramikerparken\, Salthallarna\, Blå Hallen o
+ ch Bruksgatan\, genom gång- och cykelbanor med keramisk konst\, rekreatio
+ n\, platser för vila och historiska utblickar. Dessa ska ta fasta på ker
+ amikens och teglets betydelse för Höganäs industriella kulturarv. Kons
+ ten kan gärna vara interaktiv eller taktil. Skissuppdrag: 3x100 000 SEK.
+  Budget: 5 700 000 SEK.\n\nAnsökan: https://minasidor.hoganas.se/oversikt
+ /overview/1714
+URL:https://minasidor.hoganas.se/oversikt/overview/1714
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Deadline: Konstnärlig gestaltning till Framnäsbadet: Uppdrag 2 
  – interiör
 DTSTART;TZID=Europe/Stockholm:20270118T235901
