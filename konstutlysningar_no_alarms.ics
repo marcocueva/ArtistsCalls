@@ -2,22 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//KonstAnnonser//
 BEGIN:VEVENT
-SUMMARY:Deadline: Open call: Befintligt konstverk – kort ansökningstid!
-DTSTART;TZID=Europe/Stockholm:20261213T235921
-DTEND;TZID=Europe/Stockholm:20261214T002921
-UID:0190c2f761533b1d74ba15a9305bba0d276d0feb0a1dfb1cf4a203d661675532
-DESCRIPTION:Källa: Konstpool\nOrganisation: Trollhättans stad\n\nTrollh
- ättans stad köper in ett befintligt konstverk till Sveriges första Samv
- erkanshus för våld i nära relationer. Vägghängda verk alternativt hä
- ngande verk som bidrar till en välkomnande\, trygg och inkluderande atmos
- fär sökes\, för placering i entré. Väggytan är 3x3 m. Inköpet genom
- förs 2026 och levereras senast mars 2027. Ansök med PDF om max 10 MB\, m
- ärkt med namn och efternamn. Konstkonsult samlar in och presenterar förs
- lag till kommunens samrådsgrupp. Budget: 200 000 SEK. \n\nAnsökan: https
- ://www.trollhattan.se/konsthallen/utlysningar/
-URL:https://www.trollhattan.se/konsthallen/utlysningar/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Deadline: Konstgestaltningsuppdrag Toleredsskolan\, Hus D
 DTSTART;TZID=Europe/Stockholm:20261214T235946
 DTEND;TZID=Europe/Stockholm:20261215T002946
@@ -120,6 +104,25 @@ DESCRIPTION:Källa: Konstpool\nOrganisation: Höganäs kommun\n\nHöganäs
  50 000 SEK. \n\nAnsökan: https://minasidor.hoganas.se/oversikt/overview/4
  64
 URL:https://minasidor.hoganas.se/oversikt/overview/464
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deadline: Gestaltningsuppdrag Ungdomens Hus
+DTSTART;TZID=Europe/Stockholm:20270107T235903
+DTEND;TZID=Europe/Stockholm:20270108T002903
+UID:3d8ae9054fdb5d18ee308a36c157e223d2faaf44a105f70e9c5a4be255568911
+DESCRIPTION:Källa: Konstpool\nOrganisation: Region Stockholm\n\nYrkesverk
+ samma konstnärer bjuds in att anmäla intresse för ett gestaltningsuppdr
+ ag gällande en stängd innergård med parkmiljö på Ungdomens Hus vid So
+ lna sjukhusområde. Det finns möjlighet för en tredimensionell gestaltni
+ ng bestående av flera delar som ska relatera till varandra\, platsens rum
+ sliga utformning och planerad växtlighet. Det konstnärliga uppdraget kan
+  innefatta arbete med avskärmningar\, växtlighet\, akustik\, ljus och be
+ lysning. Byggnaden beräknas vara klar 2032. Skissuppdrag: 2 x 60 000 SEK.
+  Budget: 1 300 000 SEK. Ansök via Region Stockholms e-tjänst.\n\nAnsöka
+ n: https://www.regionstockholm.se/kultur/for-kulturaktorer/bild-och-form/u
+ tlysningar/konstnarligt-gestaltningsuppdrag-ungdomenshus/
+URL:https://www.regionstockholm.se/kultur/for-kulturaktorer/bild-och-form/
+ utlysningar/konstnarligt-gestaltningsuppdrag-ungdomenshus/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Deadline: Konsthantverk\, slöjd och design till Kulturstråket i 
@@ -243,6 +246,19 @@ DESCRIPTION:Källa: Konstpool\nOrganisation: Kinda kommun\n\nKinda kommun
  ön.\n\nAnsökan: https://konstpool.se/sv/calls/view/6afc19302219b102b17c9
  391
 URL:https://konstpool.se/sv/calls/view/6afc19302219b102b17c9391
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deadline: Konstnärlig gestaltning till Sjökulla förskola 
+DTSTART;TZID=Europe/Stockholm:20270131T235925
+DTEND;TZID=Europe/Stockholm:20270201T002925
+UID:16f7ea435f226a7097f0dc913972cabe8a57746296fc84aec2dac6bdec2c7011
+DESCRIPTION:Källa: Konstpool\nOrganisation: Laholms kommun\n\nLaholms kom
+ mun bjuder in yrkesverksamma konstnärer att söka uppdraget att skapa en 
+ permanent konstnärlig gestaltning för Sjökulla förskola. Uppdraget avs
+ er en scenografisk miljö vid förskolans amfiteater där konstnärlig kva
+ litet\, barnperspektiv\, lekfullhet och hållbarhet står i fokus.\n\nAns
+ ökan: https://konstpool.se/sv/calls/view/6b00075cab4568817b13b982
+URL:https://konstpool.se/sv/calls/view/6b00075cab4568817b13b982
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Deadline: Konstnärlig gestaltning Björnaskolan och Björna simha
