@@ -2,25 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//KonstAnnonser//
 BEGIN:VEVENT
-SUMMARY:Deadline: Konstgestaltningsuppdrag Toleredsskolan\, Hus D
-DTSTART;TZID=Europe/Stockholm:20261214T235946
-DTEND;TZID=Europe/Stockholm:20261215T002946
-UID:e37c3f1e96ee9a2aa07978012e19943c5c0dd3cc66400160d3901965baa3e962
-DESCRIPTION:Källa: Konstpool\nOrganisation: Stadsfastighetsförvaltningen
-  (Göteborgs stad)\n\nKonstnärer bjuds in att lämna intresseanmälan fö
- r att delta i upphandlingen av konstgestaltningsuppdrag för Toleredsskola
- n. Uppdraget omfattar två delar: gestaltning på fasad  samt objekt på m
- ark i anslutning till entré till matsal\, bibliotek\, elevcafé och musik
- undervisning. Fasadgestaltningen ska utföras på betongelementen med mosa
- ik\, som relief e.d. Ledord för gestaltningsuppdraget är detsamma som sk
- olans – ”Utforska\, Engagera och Inspirera”.  Skolans elever ska äv
- en involveras innan arbetet påbörjas. Skissuppdrag: 3 x 35 000 SEK. Budg
- et: 800 000 SEK.\n\nAnsökan: https://www.kommersannons.se/goteborg/Notice
- /QualificationNotice/QualificationDocuments.aspx?ProcurementId=58765
-URL:https://www.kommersannons.se/goteborg/Notice/QualificationNotice/Quali
- ficationDocuments.aspx?ProcurementId=58765
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Deadline: Gestaltningsuppdrag för Godsfinkan Nyhamnen
 DTSTART;TZID=Europe/Stockholm:20261218T120041
 DTEND;TZID=Europe/Stockholm:20261218T123041
@@ -229,6 +210,24 @@ DESCRIPTION:Källa: Konstpool\nOrganisation: Lidköpings kommun\n\nLidköp
  et förgängliga förhåller sig till och formar varandra.\n\nAnsökan: ht
  tps://konstpool.se/sv/calls/view/6b09ad44f63785261fb17540
 URL:https://konstpool.se/sv/calls/view/6b09ad44f63785261fb17540
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deadline: Kirunastipendiet 2027
+DTSTART;TZID=Europe/Stockholm:20270121T235924
+DTEND;TZID=Europe/Stockholm:20270122T002924
+UID:0c52621893eea8daf6a0b015fac5cdf50d97a28e2665db265c7fb0696f70071e
+DESCRIPTION:Källa: Konstpool\nOrganisation: Kiruna kommun\n\nKirunastipen
+ diet är ett konststipendium. Stipendiet instiftades år 1959 genom ett sa
+ marbete mellan Kiruna kommun och konstföreningen Kiruna konstgille.\n\nSy
+ ftet med stipendiet är dels att göra Kiruna känt bland konstnärerna so
+ m ett värdefullt och intressant motivområde\, dels att stimulera konstin
+ tresset i staden genom att ge kirunaborna möjlighet att bekanta sig med h
+ ögklassig aktuell svensk konst.\n\nStipendiet omfattar 50 000 kr i stipen
+ dium\, en residensvistelse samt stipendiatutställning i Kiruna konsthall.
+  Kiruna kommun köper även in konst av den konstnär som tilldelats stipe
+ ndiet.\n\nAnsökan: https://konstpool.se/sv/calls/view/6b04403cb0645902a80
+ 46c81
+URL:https://konstpool.se/sv/calls/view/6b04403cb0645902a8046c81
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Deadline: SäBo Hackel\, Rimforsa
