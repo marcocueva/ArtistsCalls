@@ -4,9 +4,8 @@ from copy import deepcopy
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from bs4 import BeautifulSoup
-
 from api import fetch_all_sources
+from bs4 import BeautifulSoup
 from config import (
     EVENT_TEMPLATE,
     MONTHS,
@@ -49,6 +48,20 @@ def get_application_url(call):
     return f"https://konstpool.se/sv/calls/view/{call['_id']}"
 
 
+def parse_amount(value):
+    """Convert monetary amounts to integers, regardless of whitespace."""
+    if value is None or value == "":
+        return None
+
+    if isinstance(value, (int, float)):
+        return int(value)
+
+    # Remove all Unicode whitespace, including narrow no-break spaces.
+    cleaned = "".join(str(value).split())
+
+    return int(cleaned)
+
+
 def extract_budget(description):
     """Extract budget from free-text description."""
     if not description:
@@ -59,7 +72,7 @@ def extract_budget(description):
     if not match:
         return None
 
-    return int(match.group(1).replace(" ", ""))
+    return parse_amount(match.group(1))
 
 
 def extract_skissuppdrag(description):
@@ -73,8 +86,7 @@ def extract_skissuppdrag(description):
         return None
 
     count = int(match.group(1)) if match.group(1) else 1
-
-    fee = int(match.group(2).replace(" ", ""))
+    fee = parse_amount(match.group(2))
 
     return count, fee
 
@@ -98,13 +110,15 @@ def parse_konstpool(data):
 
         description = call.get("description", "")
 
-        proposal_fee = call.get("proposalFee")
-        execution_fee = call.get("executionFee")
+        proposal_fee = parse_amount(call.get("proposalFee"))
+        execution_fee = parse_amount(call.get("executionFee"))
 
-        # API-fält först, regex som fallback
-        budget = execution_fee or extract_budget(description)
+        # Prefer structured API values, fall back to description.
+        budget = (
+            execution_fee if execution_fee is not None else extract_budget(description)
+        )
 
-        if proposal_fee:
+        if proposal_fee is not None:
             skissuppdrag = (1, proposal_fee)
         else:
             skissuppdrag = extract_skissuppdrag(description)
@@ -131,53 +145,6 @@ def parse_konstpool(data):
         events.append(event)
 
     return events
-
-
-# def parse_konstpool(data):
-#
-#    events = []
-#
-#    for call in data:
-#        call_type = call.get("callType")
-#
-#        if not call_type:
-#            continue
-#
-#        if call_type.get("name") in SKIP_TYPES:
-#            continue
-#
-#        deadline = call.get("applicationDeadline")
-#
-#        if not deadline:
-#            continue
-#
-#        description = call.get(
-#            "description",
-#            "",
-#        )
-#
-#        event = deepcopy(EVENT_TEMPLATE)
-#
-#        event.update(
-#            {
-#                "source": "Konstpool",
-#                "id": call.get("_id"),
-#                "title": call.get("name", ""),
-#                "organization": (call.get("organization", {}).get("name", "")),
-#                "description": description,
-#                "deadline": deadline,
-#                "deadline_human": format_deadline(deadline),
-#                "application_url": get_application_url(call),
-#                "pdf_url": "",
-#                "budget": extract_budget(description),
-#                "skissuppdrag": (extract_skissuppdrag(description)),
-#                "call_type": call_type.get("name"),
-#            }
-#        )
-#
-#        events.append(event)
-#
-#    return events
 
 
 def parse_stockholm_konst(html):
