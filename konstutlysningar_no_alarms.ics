@@ -2,21 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//KonstAnnonser//
 BEGIN:VEVENT
-SUMMARY:Deadline: Keramiskt Stipendium - ansök om eller nominera
-DTSTART;TZID=Europe/Stockholm:20261231T235905
-DTEND;TZID=Europe/Stockholm:20270101T002905
-UID:9465afa14de4f4d1e7794fa15be7cfc4b131538d37dec8e332fc74087de2cd05
-DESCRIPTION:Källa: Konstpool\nOrganisation: Höganäs kommun\n\nHöganäs
-  kommun vill genom sitt keramiska stipendium uppmärksamma framstående ke
- ramiker som har tillfört keramiknäringen i Höganäs kvalitet och nyskap
- ande. Det innebär att stipendiet lyfter konstnärlig kvalitet och nyskapa
- nde inom keramiken med utgångspunkt i Höganäs starka keramiska traditio
- n. Ansökan bedöms utifrån konstnärlig verksamhet och kvalitet. Summa: 
- 50 000 SEK. \n\nAnsökan: https://minasidor.hoganas.se/oversikt/overview/4
- 64
-URL:https://minasidor.hoganas.se/oversikt/overview/464
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Deadline: Gestaltningsuppdrag Ungdomens Hus
 DTSTART;TZID=Europe/Stockholm:20270107T235903
 DTEND;TZID=Europe/Stockholm:20270108T002903
